@@ -1,0 +1,10 @@
+#Step 1: Remove conflicting packages
+conda uninstall opencv libtiff libjpeg --force
+
+#Step 2: Reinstall only what’s needed
+pip install --upgrade pip
+pip install opencv-python-headless pillow imageio
+
+#Step 3: Verify it works
+import cv2
+print("OpenCV imported successfully, version:", cv2.__version__)
